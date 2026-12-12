@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: glory-pro
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --workers 1 --threads 4 --timeout 60
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ADMIN_USER
+        value: NOBITA
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: TELEGRAM_URL
+        value: https://t.me/HG_CHEAT_VIP
+      - key: COOKIE_SECURE
+        value: "1"
+      - key: DATABASE_PATH
+        value: /var/data/glory.db
+    disk:
+      name: glory-data
+      mountPath: /var/data
+      sizeGB: 1
