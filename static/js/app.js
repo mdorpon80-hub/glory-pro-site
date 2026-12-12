@@ -628,7 +628,7 @@ async function buyPlan(planId) {
   }
 
   const confirmed = await confirmAction({
-    title: `Deploy ${plan.bot_count} bots?`,
+    title: `Order ${plan.bot_count} GLORY accounts?`,
     message: `${formatTaka(price)} will be deducted from your wallet and held until an admin approves the request. Rejections are refunded in full.`,
     confirmLabel: "Confirm & pay",
     icon: "bolt",

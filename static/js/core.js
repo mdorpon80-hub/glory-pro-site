@@ -391,10 +391,10 @@ export function planCardHTML(plan, { compact = false } = {}) {
         <small>/ ${days} days</small>
       </div>
       <ul class="plan-features">
-        <li><svg class="icon"><use href="#i-check"></use></svg>${esc(plan.bot_count)} parallel bot slots</li>
+        <li><svg class="icon"><use href="#i-check"></use></svg>${esc(plan.bot_count)} GLORY accounts per drop</li>
         <li><svg class="icon"><use href="#i-check"></use></svg>${days}-day access window</li>
-        <li><svg class="icon"><use href="#i-check"></use></svg>Wallet checkout</li>
-        <li><svg class="icon"><use href="#i-check"></use></svg>Telegram activation</li>
+        <li><svg class="icon"><use href="#i-check"></use></svg>FF GLORY PRO bio + prefix</li>
+        <li><svg class="icon"><use href="#i-check"></use></svg>Telegram delivery</li>
       </ul>
       <div class="plan-actions">
         <button type="button" class="button ${popular ? "button--gold" : "button--ghost"}" data-buy-plan="${plan.id}">${esc(label)}</button>
